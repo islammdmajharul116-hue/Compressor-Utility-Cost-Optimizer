@@ -1,0 +1,6 @@
+[package]
+name = "compressor_utility_cost_optimizer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
